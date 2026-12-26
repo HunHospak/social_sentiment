@@ -1,61 +1,52 @@
 {
   "service": "social_sentiment",
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T02:27:30+00:00",
+  "generated_at": "2026-12-26T02:14:41+00:00",
   "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "source": "stocktwits",
     "count": 15,
     "tickers": [
       {
         "ticker": "SPY",
-        "bullish": 3,
-        "bearish": 3,
-        "rated": 6,
-        "buzz": 30,
-        "sentiment_score": 0.0,
-        "label": "mixed"
-      },
-      {
-        "ticker": "QQQ",
         "bullish": 6,
-        "bearish": 3,
-        "rated": 9,
+        "bearish": 2,
+        "rated": 8,
         "buzz": 30,
-        "sentiment_score": 0.333,
+        "sentiment_score": 0.5,
         "label": "bullish"
       },
       {
-        "ticker": "NVDA",
-        "bullish": 7,
-        "bearish": 6,
-        "rated": 13,
+        "ticker": "QQQ",
+        "bullish": 3,
+        "bearish": 7,
+        "rated": 10,
         "buzz": 30,
-        "sentiment_score": 0.077,
+        "sentiment_score": -0.4,
+        "label": "bearish"
+      },
+      {
+        "ticker": "NVDA",
+        "bullish": 9,
+        "bearish": 7,
+        "rated": 16,
+        "buzz": 30,
+        "sentiment_score": 0.125,
         "label": "mixed"
       },
       {
         "ticker": "TSLA",
-        "bullish": 6,
-        "bearish": 7,
+        "bullish": 8,
+        "bearish": 5,
         "rated": 13,
         "buzz": 30,
-        "sentiment_score": -0.077,
+        "sentiment_score": 0.231,
         "label": "mixed"
       },
       {
         "ticker": "AAPL",
-        "bullish": 8,
-        "bearish": 2,
-        "rated": 10,
-        "buzz": 30,
-        "sentiment_score": 0.6,
-        "label": "bullish"
-      },
-      {
-        "ticker": "AMD",
         "bullish": 5,
         "bearish": 1,
         "rated": 6,
@@ -64,84 +55,93 @@
         "label": "bullish"
       },
       {
-        "ticker": "PLTR",
-        "bullish": 13,
-        "bearish": 1,
-        "rated": 14,
-        "buzz": 30,
-        "sentiment_score": 0.857,
-        "label": "bullish"
-      },
-      {
-        "ticker": "AMZN",
-        "bullish": 6,
-        "bearish": 1,
-        "rated": 7,
-        "buzz": 30,
-        "sentiment_score": 0.714,
-        "label": "bullish"
-      },
-      {
-        "ticker": "META",
+        "ticker": "AMD",
         "bullish": 8,
-        "bearish": 4,
-        "rated": 12,
-        "buzz": 30,
-        "sentiment_score": 0.333,
-        "label": "bullish"
-      },
-      {
-        "ticker": "MSFT",
-        "bullish": 8,
-        "bearish": 2,
-        "rated": 10,
-        "buzz": 30,
-        "sentiment_score": 0.6,
-        "label": "bullish"
-      },
-      {
-        "ticker": "COIN",
-        "bullish": 11,
-        "bearish": 2,
-        "rated": 13,
-        "buzz": 30,
-        "sentiment_score": 0.692,
-        "label": "bullish"
-      },
-      {
-        "ticker": "SMCI",
-        "bullish": 13,
-        "bearish": 2,
-        "rated": 15,
-        "buzz": 30,
-        "sentiment_score": 0.733,
-        "label": "bullish"
-      },
-      {
-        "ticker": "GME",
-        "bullish": 16,
         "bearish": 0,
-        "rated": 16,
+        "rated": 8,
         "buzz": 30,
         "sentiment_score": 1.0,
         "label": "bullish"
       },
       {
-        "ticker": "AMC",
-        "bullish": 20,
-        "bearish": 2,
-        "rated": 22,
+        "ticker": "PLTR",
+        "bullish": 4,
+        "bearish": 1,
+        "rated": 5,
         "buzz": 30,
-        "sentiment_score": 0.818,
+        "sentiment_score": 0.6,
+        "label": "bullish"
+      },
+      {
+        "ticker": "AMZN",
+        "bullish": 3,
+        "bearish": 1,
+        "rated": 4,
+        "buzz": 30,
+        "sentiment_score": 0.5,
+        "label": "insufficient"
+      },
+      {
+        "ticker": "META",
+        "bullish": 1,
+        "bearish": 0,
+        "rated": 1,
+        "buzz": 30,
+        "sentiment_score": 1.0,
+        "label": "insufficient"
+      },
+      {
+        "ticker": "MSFT",
+        "bullish": 10,
+        "bearish": 0,
+        "rated": 10,
+        "buzz": 30,
+        "sentiment_score": 1.0,
+        "label": "bullish"
+      },
+      {
+        "ticker": "COIN",
+        "bullish": 4,
+        "bearish": 5,
+        "rated": 9,
+        "buzz": 30,
+        "sentiment_score": -0.111,
+        "label": "mixed"
+      },
+      {
+        "ticker": "SMCI",
+        "bullish": 11,
+        "bearish": 1,
+        "rated": 12,
+        "buzz": 30,
+        "sentiment_score": 0.833,
+        "label": "bullish"
+      },
+      {
+        "ticker": "GME",
+        "bullish": 12,
+        "bearish": 4,
+        "rated": 16,
+        "buzz": 30,
+        "sentiment_score": 0.5,
+        "label": "bullish"
+      },
+      {
+        "ticker": "AMC",
+        "bullish": 21,
+        "bearish": 2,
+        "rated": 23,
+        "buzz": 30,
+        "sentiment_score": 0.826,
         "label": "bullish"
       },
       {
         "ticker": "SOFI",
-        "bullish": 5,
-        "bearish": 2,
-        "rated": 7,
+        "bullish": 13,
+        "bearish": 1,
+        "rated": 14,
         "buzz": 30,
-        "sentiment_score": 0.429,
+        "sentiment_score": 0.857,
         "label": "bullish"
       }
     ],
@@ -152,13 +152,13 @@
       "NVDA"
     ],
     "most_bullish": [
-      "GME",
-      "PLTR",
-      "AMC"
+      "AMD",
+      "MSFT",
+      "SOFI"
     ],
     "most_bearish": [
-      "TSLA",
-      "SPY",
+      "QQQ",
+      "COIN",
       "NVDA"
     ]
   }
